@@ -48,3 +48,10 @@ Além do limiar padrão de 0.5, foi testado o threshold de 0.3 para aumentar a d
 ## Explicabilidade
 
 Foi utilizada a biblioteca SHAP para identificar as variáveis que mais influenciaram as decisões do modelo.
+## Conclusão
+
+A detecção de fraudes é um problema altamente desbalanceado, tornando a acurácia uma métrica insuficiente.
+
+Os modelos Regressão Logística, Random Forest e XGBoost foram comparados com foco em Recall, Precisão e F1-score da classe fraude.
+
+O ajuste do limiar de decisão permitiu aumentar a identificação de fraudes, enquanto o SHAP forneceu interpretabilidade ao modelo, indicando as variáveis mais relevantes para as previsões.
